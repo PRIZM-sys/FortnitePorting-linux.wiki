@@ -30,7 +30,9 @@ In its current state, FortnitePorting-linux cannot automatically install either 
 For the Blender plugin, you can either:
 - Go to [Releases](https://github.com/PRIZM-sys/FortnitePorting-linux/releases) and download `fortnite-porting.zip`, or
 - Download the source code, navigate to `/Plugins/Blender` and compress `fortnite-porting` into a .zip file.
-You then need to open Blender, and drag-and-drop the .zip file into Blender like any other legacy plugin. You **must** activate it, else it won't work. The `fortnite-porting.zip` file is the same as if you were to download the source code and .zip it yourself, however I'll include it in releases until I restore the automatic install feature.
+You then need to open Blender, and drag-and-drop the .zip file into Blender like any other legacy plugin. 
+
+You **must** activate the plugin, else it won't work. The `fortnite-porting.zip` file is the same as if you were to download the source code and .zip it yourself, however I'll include it in releases until I restore the automatic install feature.
 
 I don't personally have Unreal Engine, and I'm not sure my computer would appreciate me trying to run it, so I'm unsure on how well the UE plugin will hold up.
 
