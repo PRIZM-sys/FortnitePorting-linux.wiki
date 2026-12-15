@@ -28,7 +28,7 @@ Note: Some Blender installs simply refuse to recognize the library `zstandard`. 
 In its current state, FortnitePorting-linux cannot automatically install either plugin, and you'll need to install them manually.
 
 For the Blender plugin, you can either:
-- Go to Releases [add link in a second] and download `fortnite-porting.zip`, or
+- Go to [Releases](https://github.com/PRIZM-sys/FortnitePorting-linux/releases) and download `fortnite-porting.zip`, or
 - Download the source code, navigate to `/Plugins/Blender` and compress `fortnite-porting` into a .zip file.
 You then need to open Blender, and drag-and-drop the .zip file into Blender like any other legacy plugin. You **must** activate it, else it won't work. The `fortnite-porting.zip` file is the same as if you were to download the source code and .zip it yourself, however I'll include it in releases until I restore the automatic install feature.
 
