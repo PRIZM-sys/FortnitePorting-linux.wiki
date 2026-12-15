@@ -21,7 +21,7 @@ This will create a single executable file in FortnitePorting-linux/src/Release/.
 When starting the app for the first time, make sure you set *every* path to be exclusive to *your* computer. Set it to *your* Fortnite installation, *your* preferred asset path, etc. Else FortnitePorting will assume you use Windows paths and fail.
 
 ## Plugins
-Note: Some Blender installs simply refuse to recognize the library `zstandard`. This is needed for the Blender plugin. If you run across a `No module named zstandard` error, install the Flatpak version of Blender. The .appimage version of BforArtists works fine out of the box, and I'm not sure about other forks' functionality.
+Note: Some Blender installs simply refuse to recognize the library `zstandard`. This is needed for the Blender plugin. If you run across a `No module named zstandard` error, install the Flatpak version of Blender. The compressed install of Bforartists works fine out of the box, and I'm not sure about other forks' functionality.
 
 ***
 
