@@ -21,15 +21,17 @@ This will create a single executable file in FortnitePorting-linux/src/Release/.
 When starting the app for the first time, make sure you set *every* path to be exclusive to *your* computer. Set it to *your* Fortnite installation, *your* preferred asset path, etc. Else FortnitePorting will assume you use Windows paths and fail.
 
 ## Plugins
-Currently, the Blender plugin fails with "No module named zstandard" and I don't have the energy to fix it tonight. I'll update this when I fix it.
+Note: Some Blender installs simply refuse to recognize the library `zstandard`. This is needed for the Blender plugin. If you run across a `No module named zstandard` error, install the Flatpak version of Blender. The .appimage version of BforArtists works fine out of the box, and I'm not sure about other forks' functionality.
 
-~~In its current state, FortnitePorting-linux cannot automatically install the Blender plugin for you, and I assume it can't install the UE plugin either.~~
+***
 
-~~For the Blender plugin, you can either:~~
-~~- Go to Releases [add link in a second] and download `fortnite-porting.zip`, or~~
-~~- Download the source code, navigate to `/Plugins/Blender` and compress `fortnite-porting` into a .zip file.~~
-~~You then need to open Blender, and drag-and-drop the .zip file into Blender like any other legacy plugin.~~
+In its current state, FortnitePorting-linux cannot automatically install either plugin, and you'll need to install them manually.
 
-~~I'm not sure how to install the UE plugin, I apologize.~~
+For the Blender plugin, you can either:
+- Go to Releases [add link in a second] and download `fortnite-porting.zip`, or
+- Download the source code, navigate to `/Plugins/Blender` and compress `fortnite-porting` into a .zip file.
+You then need to open Blender, and drag-and-drop the .zip file into Blender like any other legacy plugin. You do not need to activate it. The `fortnite-porting.zip` file is the same as if you were to download the source code and .zip it yourself, however I'll include it in releases until I restore the automatic install feature.
 
-~~**This is solely a workaround until I figure out how to make this app recognize the programs on Linux and install the respective plugins.**~~
+I don't personally have Unreal Engine, and I'm not sure my computer would appreciate me trying to run it, so I'm unsure on how well the UE plugin will hold up.
+
+**This is solely a workaround until I figure out how to make this app recognize the programs on Linux and install their respective plugins.**
